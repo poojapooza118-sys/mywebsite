@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #cec8f3;
+}
+
+header {
+    background-color: #e84014;
+    color: #d93434;
+    padding: 20px 0;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+}
+main {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+main section {
+    flex: 1;
+}
+
+section#about {
+    background-color: #1c1956;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 5px;
+}
+
+#education {
+    background-color: #d93434;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+nav a {
+    background-color: #eee9e4;
+    color: #1fbaee;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+}
+
+input,
+select,
+textarea {
+    font-size: 16px;
+    max-width: 100%;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    background-color: lightcoral;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #d31fa3;
+    border-radius: 4px;
+}
+
+fieldset {
+    border: 1px solid #c4aa18;
+    padding: 10px;
+}
+
+button {
+    background-color: #342f2f;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
